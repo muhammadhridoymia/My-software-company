@@ -27,7 +27,7 @@ function Process() {
       <div className="process-step">
         <h3>2. UI/UX Design</h3>
         <p>
-          Our designers create the **look and feel** of your website before
+          Our designers create the look and feel of your website before
           coding starts.
         </p>
         <ul>
@@ -44,8 +44,8 @@ function Process() {
           website.
         </p>
         <ul>
-          <li>Frontend coding (HTML, CSS, JavaScript, React)</li>
-          <li>Backend setup (Node.js, Express, Database if needed)</li>
+          <li>Frontend coding (HTML, CSS, JavaScript, React, Next.js, etc.)</li>
+          <li>Backend setup (Node.js, Express, PHP, Database if needed)</li>
           <li>Integration of forms, payment, or other features</li>
         </ul>
       </div>

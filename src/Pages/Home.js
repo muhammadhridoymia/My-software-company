@@ -13,9 +13,12 @@ import nogadLogo from '../assets/nogad.png';
 import Rocket from '../assets/rocket.webp'
 import Navbar from "../Conponent/Navbar";
 import Process from "../Conponent/Process";
-import banner from '../assets/banner.webp'
+import bottom_banner from '../assets/banner.webp'
+import { useNavigate } from "react-router-dom";
+
 
 function Home() {
+  const navigate = useNavigate();
   const [show, setShow] = useState(false);
 
   const ShowHandaler = () => {
@@ -31,13 +34,11 @@ function Home() {
 
       <div className="home-container">
         {/** Header Section */}
-        <div className="home-header">
           <div className="header-content">
             <h3>We Build Modern Websites for Your Business</h3>
             <h2>Professional, Fast, Mobile-Friendly</h2>
-            <button>Watch Our Projects</button>
+            <button onClick={() => navigate("/project")}>Watch Our Projects</button>
           </div>
-        </div>
 
         {/* Our Services Section */}
         <div className="service-tag" id="services">
@@ -98,22 +99,35 @@ function Home() {
           </div>
         </div>
 
-        {/** Bottom Section */}
-        <div id="contact">
+          {/** Bottom Section */}
+<div className="home-bottom-container" style={{ backgroundImage: `url(${bottom_banner})` }}>
+  <p className="title">We Accept</p>
+  <div className="payment-methods">
+    <div className="bkash">
+      <img src={bkashLogo} alt="Bkash Logo" />
+    </div>
+    <div className="bkash">
+      <img src={nogadLogo} alt="Nogad Logo" />
+    </div>
+    <div className="bkash">
+      <img src={Rocket} alt="Rocket Logo" />
+    </div>
+  </div>
 
-          <div className="home-bottom-container">
-            <p> We accept</p>
-            <div className="bkash">
-              <img src={bkashLogo} alt="Bkash Logo" />
-            </div>
-            <div className="bkash">
-              <img src={nogadLogo} alt="Nogad Logo" />
-            </div>
-            <div className="bkash">
-              <img src={Rocket} alt="Nogad Logo" />
-            </div>
-          </div>
-        </div>
+  {/* Contact Info */}
+  <div className="contact-info">
+    <p>📞 +880 1234-567890</p>
+    <p>📧 yourmail@gmail.com</p>
+    <p>🌍 Dhaka, Bangladesh</p>
+  </div>
+
+  {/* Copyright */}
+  <div className="footer-copy">
+    <p>© {new Date().getFullYear()} Your Company Name. All Rights Reserved.</p>
+  </div>
+</div>
+
+        
       </div>
     </div>
   );

@@ -50,7 +50,7 @@ function Portfolio() {
     </li>
   </ul>
   <h1>Start from 2,990TK </h1>
-  <button>See Demo</button>
+  <button onClick={() => navigate('/project')}>See Demo</button>
   <div>
     <button onClick={() => navigate('/form')}>Get Started</button>
   </div>

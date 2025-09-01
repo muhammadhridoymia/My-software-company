@@ -35,8 +35,10 @@ function ContactPage() {
         {/**form */}
         <div className='Contact-form'>
             <h1>Make a website</h1>
+            <p>Our team will contact with you in 24 hours</p>
             <form>
                 <input type="text" placeholder="Your Name" />
+                <input type='text' placeholder='Your Phone Number'/>
                 <input type="email" placeholder="Your Email" />
                 <textarea placeholder="Your Message"></textarea>
                 <button type="submit">Send Message</button>

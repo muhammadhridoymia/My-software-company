@@ -58,8 +58,8 @@ function Coustom() {
       <li>Bug fixes & performance monitoring</li>
       <li>Post-launch support & updates</li>
     </ul>
-    <h1>Start from 10,000TK</h1>
-    <button>See Demo</button>
+    <h1>Start from 30,000TK</h1>
+    <button onClick={() => navigate('/project')}>See Demo</button>
     <div>
       <button onClick={() => navigate('/form')}>Get Started</button>
     </div>
